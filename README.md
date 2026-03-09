@@ -39,16 +39,6 @@ Most of my work went into contributing to [ProveKit](https://github.com/worldfnd
 - [#255](https://github.com/worldfnd/provekit/pull/255) — Remove keys dependency from CI.
 - [#315](https://github.com/worldfnd/provekit/pull/315) — Update nightly in CI, revert to opt level 3.
 
-## Poster
-
-The thesis poster covers the full pipeline: background on ZKPs and R1CS, comparison of proof systems (Groth16, PLONK, STARKs, Bulletproofs, WHIR), ProveKit's architecture, my contributions, and zkPassport identity verification as an application.
-
-Build with:
-```bash
-cd Thesis_Presentation && tectonic main.tex
-```
-
-Requires [tectonic](https://tectonic-typesetting.github.io/) and Raleway + Lato fonts.
 
 ## References
 
